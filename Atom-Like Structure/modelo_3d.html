@@ -1,0 +1,126 @@
+<div id="3dmolviewer_17698783409864914"  style="position: relative; width: 400px; height: 400px;">
+        <p id="3dmolwarning_17698783409864914" style="background-color:#ffcccc;color:black">3Dmol.js failed to load for some reason.  Please check your browser console for error messages.<br></p>
+        </div>
+<script>
+
+var loadScriptAsync = function(uri){
+  return new Promise((resolve, reject) => {
+    //this is to ignore the existence of requirejs amd
+    var savedexports, savedmodule;
+    if (typeof exports !== 'undefined') savedexports = exports;
+    else exports = {}
+    if (typeof module !== 'undefined') savedmodule = module;
+    else module = {}
+
+    var tag = document.createElement('script');
+    tag.src = uri;
+    tag.async = true;
+    tag.onload = () => {
+        exports = savedexports;
+        module = savedmodule;
+        resolve();
+    };
+  var firstScriptTag = document.getElementsByTagName('script')[0];
+  firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+});
+};
+
+if(typeof $3Dmolpromise === 'undefined') {
+$3Dmolpromise = null;
+  $3Dmolpromise = loadScriptAsync('https://cdn.jsdelivr.net/npm/3dmol@2.5.4/build/3Dmol-min.js');
+}
+
+var viewer_17698783409864914 = null;
+var warn = document.getElementById("3dmolwarning_17698783409864914");
+if(warn) {
+    warn.parentNode.removeChild(warn);
+}
+$3Dmolpromise.then(function() {
+viewer_17698783409864914 = $3Dmol.createViewer(document.getElementById("3dmolviewer_17698783409864914"),{backgroundColor:"white"});
+viewer_17698783409864914.zoomTo();
+	viewer_17698783409864914.addSphere({"center": {"x": 0, "y": 0, "z": 0}, "radius": 1.2, "color": "red"});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.9779700469616692, "y": 1.606533561986657, "z": -0.2555223556245467}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.300985858329261, "y": -2.497242894852694, "z": -1.003386674086773}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.753286877213661, "y": -2.062510968882304, "z": -3.754452985526254}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.20428968897276967, "y": 0.11229537001502621, "z": 0.032853816331400054}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.021222261489304, "y": 3.7280452068256658, "z": 1.1762852063463125}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.1020589862450683, "y": 2.5788778957168166, "z": 0.23099238351334073}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.8447983715839023, "y": 0.8727194132755951, "z": -2.408052333204047}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.5194844137105896, "y": 2.716724706940438, "z": -3.211504428352116}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.3181950998701275, "y": -1.9764048549881261, "z": 0.13562485551664594}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.187662262192986, "y": 0.4914916950261885, "z": 2.8449662681131995}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.9185009022485833, "y": 0.5579994876399379, "z": -0.3177254491922126}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.7498255123463933, "y": -0.26035602682976045, "z": -3.186080098662826}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.5231383654814978, "y": -0.3529092770390694, "z": -1.9624766158475992}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.378822597477223, "y": 3.8513521788445217, "z": -2.822306749690026}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.1159991827802784, "y": 0.7523320820338224, "z": 0.27372367105380846}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.76454776671011, "y": -2.4704732256967255, "z": -1.710763546968816}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.9468799247671917, "y": 2.010095920411757, "z": 0.37774572237356363}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.9068170987173447, "y": 2.3555030576723928, "z": -2.099213075971944}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.52134019602933, "y": 2.9344472667275845, "z": -3.4536725705061}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.3199473882097106, "y": -0.08526108139602151, "z": 3.8389333459998785}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.612340588698678, "y": 1.3280066962261214, "z": 1.0230785669136786}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.9956771029629587, "y": 3.2245631792679097, "z": -0.6540702918754429}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.692873915490834, "y": -1.7158538673131218, "z": 3.1489843423154333}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.0892740690139524, "y": -1.8134320534808506, "z": 3.8114039561181094}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.1562163458495593, "y": 3.1667517134857457, "z": -2.7848446615937323}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.711051268490319, "y": 0.299232452549413, "z": 3.7592485711801054}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.4768926978154191, "y": -3.626732737068223, "z": 1.176436846340545}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.7617014522967676, "y": 3.701494552457656, "z": -0.7112449954412785}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.4521689790969914, "y": -0.14073004234372188, "z": 2.9905838436597296}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.04216416999074468, "y": 2.7285683693907483, "z": -2.0642166476923673}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.3872278082393139, "y": -0.6110614938737271, "z": -0.5376859426608966}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.593338668789227, "y": 2.181415904610258, "z": -3.7777079972053684}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.5147355052916467, "y": 2.887741111411599, "z": -1.935767801363344}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.7038963291514726, "y": 2.2187509678129613, "z": -0.17188922982480026}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.7870167841041198, "y": 0.3957666283318044, "z": -1.2880035977134092}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.573752912738339, "y": -1.2131712998517061, "z": 0.7797985876637084}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.93523045989959, "y": -1.851630000990216, "z": -0.19287951008818727}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.5010373188180823, "y": 1.9901211178149545, "z": 0.649660837070777}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.630985585556579, "y": 1.3233306526038309, "z": -1.7293598617562722}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.1481653009027895, "y": 0.6821000103298331, "z": -3.6868993492080575}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.4699269045002463, "y": 3.3047101553669584, "z": -2.057884098353907}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.08471211103665155, "y": 2.168792321665107, "z": -3.1736544590611055}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.3400043331815956, "y": -1.87670429702057, "z": -0.5358999653361858}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.9109960219775317, "y": 1.6613626358874667, "z": -3.2152047637290018}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.4334195799066656, "y": 0.37329975869286347, "z": -0.6963573180492348}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.9719977358865712, "y": 2.1486946884779696, "z": 3.7727009394809325}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.7411917483840895, "y": -3.887829515443074, "z": -1.8951182663619193}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.2852666041851757, "y": 2.4120772993699475, "z": -0.368007352059994}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.8451929755097431, "y": 3.106868669898943, "z": -2.40035638161725}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.667467172237113, "y": -3.864214276769099, "z": -3.9240199349065463}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.912193472485975, "y": 3.4701302574885817, "z": -0.3300269985793891}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.5042613429087712, "y": 0.9759704191382399, "z": -2.9064214264220762}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.1892964836844895, "y": -0.24792732922680116, "z": -1.737016443667935}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 0.1271784980093411, "y": 3.2122072581905794, "z": -3.1890703666156615}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.092820221559937, "y": 1.6424239549657447, "z": 1.16343446414331}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.2114108061127844, "y": 2.924523070648519, "z": -3.2624481942931522}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.7042462102161666, "y": -0.12499860391881157, "z": 0.41251099185642914}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.5553254487529857, "y": 2.1241263113320032, "z": 1.3926932820749203}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.7869632466179572, "y": 2.3388174894150326, "z": -3.5912586683417898}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.5490194419113976, "y": 2.6106382393934204, "z": -0.5787720000301873}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.09469953774791673, "y": -0.1768599219560203, "z": -0.12021986913496363}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.5630230820050448, "y": -2.0591467208678145, "z": 1.7857686130387957}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.9514038781920648, "y": 3.6480864800278283, "z": -3.9791098580285027}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.0058399570841603, "y": 0.5135197659437711, "z": -3.9057154940199688}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.5425181731050825, "y": 0.11393544673207057, "z": 0.7672669797046483}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.695592175411787, "y": 2.6160638734777004, "z": -2.841631851404623}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.3586765202027076, "y": -3.652228266359316, "z": -3.901994057520313}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.9970392196766094, "y": -2.415436883053359, "z": -1.7168145534418446}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.9318432146261246, "y": -2.7740126532805673, "z": 2.3974352974696673}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.920504019303717, "y": -2.207185204756107, "z": 2.7105825279412317}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 2.899803729545802, "y": 2.442325720043999, "z": -2.2720941659965677}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.1742001785573724, "y": 1.5097385388597129, "z": -1.628406340620085}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.07516631085422265, "y": 1.024758600114314, "z": 2.275075995720238}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.9433740899330649, "y": 2.5144275630040003, "z": 0.1615683757694022}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -1.9179543984908518, "y": 1.709342166606624, "z": -2.275700559069013}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 1.9062474109432515e-05, "y": -0.16258608476882586, "z": 0.19299699274201831}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -0.16703999770654576, "y": -3.6454203426560357, "z": -0.026088105919884974}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -3.1718656289692886, "y": 3.321625986812757, "z": 0.7367068261763112}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": -2.0206957828433554, "y": -1.9263770430581504, "z": -3.4159269215198638}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.addSphere({"center": {"x": 3.9881610069133675, "y": 3.826177004683129, "z": -3.689648621952279}, "radius": 0.2, "color": "cyan", "opacity": 0.5});
+	viewer_17698783409864914.setBackgroundColor("black");
+	viewer_17698783409864914.zoomTo();
+viewer_17698783409864914.render();
+});
+</script>
